@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>QuickBite - Food Delivery</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', sans-serif; }
+    body { background: #f8f9fa; color: #333; }
+
+    header {
+      background: linear-gradient(135deg, #ff6b35, #f7931e);
+      color: white;
+      padding: 20px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+    }
+    header h1 { font-size: 26px; }
+    header nav a { color: white; text-decoration: none; margin-left: 20px; font-weight: 500; }
+    header nav a:hover { text-decoration: underline; }
+
+    .hero {
+      text-align: center;
+      padding: 60px 20px;
+      background: #fff;
+    }
+    .hero h2 { font-size: 36px; margin-bottom: 15px; color: #ff6b35; }
+    .hero p { font-size: 18px; color: #666; }
+
+    .menu {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 25px;
+      padding: 40px;
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+    .card {
+      background: #fff;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+      overflow: hidden;
+      transition: transform 0.2s;
+    }
+    .card:hover { transform: translateY(-5px); }
+    .card img { width: 100%; height: 160px; object-fit: cover; }
+    .card .info { padding: 15px; }
+    .card h3 { margin-bottom: 6px; }
+    .card .price { color: #ff6b35; font-weight: bold; font-size: 18px; }
+    .card button {
+      margin-top: 12px;
+      width: 100%;
+      padding: 10px;
+      background: #ff6b35;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      font-weight: 600;
+    }
+    .card button:hover { background: #e55a2b; }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #222;
+      color: #bbb;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>🍔 QuickBite</h1>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">Menu</a>
+      <a href="#">Orders</a>
+      <a href="#">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h2>Delicious Food, Delivered Fast</h2>
+    <p>Order your favourite meals from top restaurants near you.</p>
+  </section>
+
+  <section class="menu">
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=400" alt="Pizza" />
+      <div class="info">
+        <h3>Margherita Pizza</h3>
+        <p class="price">₹299</p>
+        <button onclick="order('Margherita Pizza')">Order Now</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=400" alt="Burger" />
+      <div class="info">
+        <h3>Classic Cheeseburger</h3>
+        <p class="price">₹199</p>
+        <button onclick="order('Cheeseburger')">Order Now</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1585032226651-759b368d7246?w=400" alt="Pasta" />
+      <div class="info">
+        <h3>Alfredo Pasta</h3>
+        <p class="price">₹249</p>
+        <button onclick="order('Alfredo Pasta')">Order Now</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?w=400" alt="Biryani" />
+      <div class="info">
+        <h3>Chicken Biryani</h3>
+        <p class="price">₹349</p>
+        <button onclick="order('Chicken Biryani')">Order Now</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1571091718767-18b5b1457add?w=400" alt="Fries" />
+      <div class="info">
+        <h3>Crispy Fries</h3>
+        <p class="price">₹99</p>
+        <button onclick="order('Crispy Fries')">Order Now</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1565958011703-44f9829ba187?w=400" alt="Dessert" />
+      <div class="info">
+        <h3>Chocolate Brownie</h3>
+        <p class="price">₹149</p>
+        <button onclick="order('Chocolate Brownie')">Order Now</button>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    &copy; 2026 QuickBite. All rights reserved.
+  </footer>
+
+  <script>
+    function order(item) {
+      alert('✅ ' + item + ' added to your cart!\nProceeding to checkout...');
+    }
+  </script>
+</body>
+</html>
